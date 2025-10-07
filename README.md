@@ -2,7 +2,7 @@
   
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dobrotacreator&layout=compact&theme=radical)
 
-## 📁 Repository Naming Convention 
+## 📁 Repository Naming Convention
 
 | Prefix | Purpose |
 |--------|---------|
