@@ -1,6 +1,6 @@
 <div align="center">
   
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dobrotacreator&layout=compact&theme=radical&v=2)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dobrotacreator&layout=compact&theme=radical&v=1)
 
 ## 📁 Repository Naming Convention
 
